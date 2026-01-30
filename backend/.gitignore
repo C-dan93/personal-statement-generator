@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+
+# Environment variables
+.env
+
+# Database
+database.db
+*.db
+
+# Uploads (optional - you might want to ignore uploaded files)
+uploads/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
